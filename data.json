@@ -1,0 +1,452 @@
+[
+   {
+      "id": 1,
+      "name": "Alice Johnson",
+      "major": "Data Analytics",
+      "languages": ["Rust", "Kotlin", "Ruby", "PHP"],
+      "frameworks": ["Qt", "Laravel", "Vue"],
+      "workWith": ["Owen Perry", "Jamal Robinson", "Lily Richardson"],
+      "dontWorkWith": ["Riley Morgan", "Carter Cox"]
+   },
+   {
+      "id": 2,
+      "name": "Bob Smith",
+      "major": "Data Science",
+      "languages": ["Go", "PHP", "Ruby", "Julia"],
+      "frameworks": ["Figma", "ASP.NET", "Vue"],
+      "workWith": ["Daniel Lopez", "Frank Miller", "Grace Lee"],
+      "dontWorkWith": ["Owen Perry", "Riley Morgan"]
+   },
+   {
+      "id": 3,
+      "name": "Charlie Nguyen",
+      "major": "Information Technology",
+      "languages": ["F#", "Kotlin", "Bash", "Lisp"],
+      "frameworks": ["Node.js", "Angular", "Hibernate"],
+      "workWith": ["Ava Wilson", "Mia Lewis", "Layla Foster"],
+      "dontWorkWith": ["Matthew Green", "Logan Bennett"]
+   },
+   {
+      "id": 4,
+      "name": "David Kim",
+      "major": "Network Engineering",
+      "languages": ["Julia", "Scala", "Dart", "Perl"],
+      "frameworks": ["Pandas", "Vue", "TensorFlow"],
+      "workWith": ["Alexander King", "Charlotte Baker", "Hannah Patel"],
+      "dontWorkWith": ["Sophia Martinez", "Alexander King"]
+   },
+   {
+      "id": 5,
+      "name": "Eve Torres",
+      "major": "Software Engineering",
+      "languages": ["Julia", "Assembly", "SQL", "C#"],
+      "frameworks": ["Wireshark", "OpenCV", "ASP.NET"],
+      "workWith": ["Aria Campbell", "Charlie Nguyen", "Jamal Robinson"],
+      "dontWorkWith": ["Noah White", "Alexander King"]
+   },
+   {
+      "id": 6,
+      "name": "Frank Miller",
+      "major": "Network Engineering",
+      "languages": ["Assembly", "JavaScript", "C++", "Dart"],
+      "frameworks": ["Laravel", "Rails", "Django"],
+      "workWith": ["William Wood", "Charlie Nguyen", "Harper Turner"],
+      "dontWorkWith": ["Mia Lewis", "Daniel Lopez"]
+   },
+   {
+      "id": 7,
+      "name": "Grace Lee",
+      "major": "Data Analytics",
+      "languages": ["JavaScript", "Prolog", "MATLAB", "Kotlin"],
+      "frameworks": ["Express", "React", "OpenCV"],
+      "workWith": ["Owen Perry", "Sophia Martinez", "Avery Howard"],
+      "dontWorkWith": ["Logan Bennett", "Olivia Brown"]
+   },
+   {
+      "id": 8,
+      "name": "Hannah Patel",
+      "major": "Robotics",
+      "languages": ["JavaScript", "C#", "Dart", "Scala"],
+      "frameworks": ["Laravel", "Express", "OpenCV"],
+      "workWith": ["Elijah Price", "Mia Lewis", "Scarlett Evans"],
+      "dontWorkWith": ["Alexander King", "Olivia Brown"]
+   },
+   {
+      "id": 9,
+      "name": "Ivy Chen",
+      "major": "Data Science",
+      "languages": ["Go", "C#", "Julia", "Prolog"],
+      "frameworks": ["OpenCV", "Spring Boot", "Figma"],
+      "workWith": ["Mason Taylor", "Nora Coleman", "Eve Torres"],
+      "dontWorkWith": ["Daniel Lopez", "Ella Rivera"]
+   },
+   {
+      "id": 10,
+      "name": "Jamal Robinson",
+      "major": "Information Systems",
+      "languages": ["Go", "Kotlin", "Assembly", "MATLAB"],
+      "frameworks": ["Next.js", "Bootstrap", "Metasploit"],
+      "workWith": ["Henry Wright", "Aria Campbell", "David Kim"],
+      "dontWorkWith": ["Sebastian Ward", "Nora Coleman"]
+   },
+   {
+      "id": 11,
+      "name": "Sophia Martinez",
+      "major": "Information Technology",
+      "languages": ["MATLAB", "C#", "Rust", "PHP"],
+      "frameworks": ["TensorFlow", "Spring Boot", "Angular"],
+      "workWith": ["Grace Lee", "Alice Johnson", "Hannah Patel"],
+      "dontWorkWith": ["Benjamin Young", "Amelia Scott"]
+   },
+   {
+      "id": 12,
+      "name": "Liam Anderson",
+      "major": "Data Science",
+      "languages": ["Rust", "Java", "Lisp", "Go"],
+      "frameworks": ["PyTorch", "React", "Hibernate"],
+      "workWith": ["Eve Torres", "Aria Campbell", "Lucas Adams"],
+      "dontWorkWith": ["Carter Cox", "Layla Foster"]
+   },
+   {
+      "id": 13,
+      "name": "Noah White",
+      "major": "Network Engineering",
+      "languages": ["Prolog", "F#", "TypeScript", "Go"],
+      "frameworks": ["Qt", "Metasploit", "Keras"],
+      "workWith": ["Grace Lee", "Carter Cox", "Nora Coleman"],
+      "dontWorkWith": ["Alexander King", "Harper Turner"]
+   },
+   {
+      "id": 14,
+      "name": "Olivia Brown",
+      "major": "Computer Engineering",
+      "languages": ["TypeScript", "Java", "Julia", "Dart"],
+      "frameworks": ["Next.js", "FastAPI", "Rails"],
+      "workWith": ["Daniel Lopez", "Alice Johnson", "Ethan Davis"],
+      "dontWorkWith": ["William Wood", "Sebastian Ward"]
+   },
+   {
+      "id": 15,
+      "name": "Mason Taylor",
+      "major": "Information Technology",
+      "languages": ["Scala", "C#", "Prolog", "Julia"],
+      "frameworks": ["Qt", "Django", "Spring Boot"],
+      "workWith": ["Alice Johnson", "Avery Howard", "Grace Lee"],
+      "dontWorkWith": ["William Wood", "Mia Lewis"]
+   },
+   {
+      "id": 16,
+      "name": "Isabella Garcia",
+      "major": "Software Engineering",
+      "languages": ["Go", "Perl", "JavaScript", "TypeScript"],
+      "frameworks": ["Angular", "ASP.NET", "Hibernate"],
+      "workWith": ["Owen Perry", "Victoria Reed", "Elijah Price"],
+      "dontWorkWith": ["Sophia Martinez", "Layla Foster"]
+   },
+   {
+      "id": 17,
+      "name": "Ethan Davis",
+      "major": "Network Engineering",
+      "languages": ["F#", "Prolog", "Bash", "Lisp"],
+      "frameworks": ["Flask", "FastAPI", "Figma"],
+      "workWith": ["Bob Smith", "William Wood", "Nora Coleman"],
+      "dontWorkWith": ["Bob Smith", "Frank Miller"]
+   },
+   {
+      "id": 18,
+      "name": "Ava Wilson",
+      "major": "UX Design",
+      "languages": ["F#", "MATLAB", "SQL", "Kotlin"],
+      "frameworks": ["Express", "TensorFlow", "Node.js"],
+      "workWith": ["Scarlett Evans", "Grace Brooks", "Michael Peterson"],
+      "dontWorkWith": ["Alexander King", "Lucas Adams"]
+   },
+   {
+      "id": 19,
+      "name": "James Hall",
+      "major": "Computer Engineering",
+      "languages": ["F#", "C#", "Dart", "Java"],
+      "frameworks": ["Spring Boot", "Tailwind CSS", "Laravel"],
+      "workWith": ["Lily Richardson", "Scarlett Evans", "Olivia Brown"],
+      "dontWorkWith": ["Victoria Reed", "Charlie Nguyen"]
+   },
+   {
+      "id": 20,
+      "name": "Mia Lewis",
+      "major": "Data Science",
+      "languages": ["C#", "Julia", "Perl", "F#"],
+      "frameworks": ["Pandas", "Spring Boot", "Tailwind CSS"],
+      "workWith": ["Daniel Lopez", "Layla Foster", "Mason Taylor"],
+      "dontWorkWith": ["Victoria Reed", "Riley Morgan"]
+   },
+   {
+      "id": 21,
+      "name": "Benjamin Young",
+      "major": "Robotics",
+      "languages": ["Java", "Julia", "Bash", "Perl"],
+      "frameworks": ["Qt", "Tailwind CSS", "React"],
+      "workWith": ["Lucas Adams", "Mia Lewis", "Amelia Scott"],
+      "dontWorkWith": ["Bob Smith", "Carter Cox"]
+   },
+   {
+      "id": 22,
+      "name": "Amelia Scott",
+      "major": "Information Systems",
+      "languages": ["PHP", "R", "Go", "Scala"],
+      "frameworks": ["Spring Boot", "React", "TensorFlow"],
+      "workWith": ["Mason Taylor", "Layla Foster", "Ivy Chen"],
+      "dontWorkWith": ["Sophia Martinez", "Bob Smith"]
+   },
+   {
+      "id": 23,
+      "name": "Lucas Adams",
+      "major": "Artificial Intelligence",
+      "languages": ["Assembly", "Scala", "Ruby", "Bash"],
+      "frameworks": ["Bootstrap", "Spring Boot", "Keras"],
+      "workWith": ["Layla Foster", "Noah White", "Frank Miller"],
+      "dontWorkWith": ["Ethan Davis", "Sebastian Ward"]
+   },
+   {
+      "id": 24,
+      "name": "Charlotte Baker",
+      "major": "Cybersecurity",
+      "languages": ["Java", "Julia", "MATLAB", "C#"],
+      "frameworks": ["PyTorch", "Next.js", "Qt"],
+      "workWith": ["James Hall", "Zoe Hughes", "William Wood"],
+      "dontWorkWith": ["Jamal Robinson", "Daniel Lopez"]
+   },
+   {
+      "id": 25,
+      "name": "Henry Wright",
+      "major": "Computer Science",
+      "languages": ["Ruby", "C#", "PHP", "Scala"],
+      "frameworks": ["Express", "Rails", "Qt"],
+      "workWith": ["Alexander King", "Amelia Scott", "James Hall"],
+      "dontWorkWith": ["Nora Coleman", "Mia Lewis"]
+   },
+   {
+      "id": 26,
+      "name": "Harper Turner",
+      "major": "Information Systems",
+      "languages": ["Go", "Ruby", "TypeScript", "Java"],
+      "frameworks": ["Wireshark", "FastAPI", "Angular"],
+      "workWith": ["Charlie Nguyen", "Alexander King", "Hannah Patel"],
+      "dontWorkWith": ["William Wood", "Frank Miller"]
+   },
+   {
+      "id": 27,
+      "name": "Alexander King",
+      "major": "Computer Engineering",
+      "languages": ["Python", "Bash", "Perl", "SQL"],
+      "frameworks": ["PyTorch", "Spring Boot", "FastAPI"],
+      "workWith": ["Bob Smith", "Grace Lee", "Charlie Nguyen"],
+      "dontWorkWith": ["Sebastian Ward", "Ella Rivera"]
+   },
+   {
+      "id": 28,
+      "name": "Ella Rivera",
+      "major": "Cybersecurity",
+      "languages": ["SQL", "Python", "PHP", "Ruby"],
+      "frameworks": ["Keras", "ASP.NET", "Tailwind CSS"],
+      "workWith": ["Frank Miller", "Avery Howard", "Henry Wright"],
+      "dontWorkWith": ["Noah White", "Victoria Reed"]
+   },
+   {
+      "id": 29,
+      "name": "Daniel Lopez",
+      "major": "Network Engineering",
+      "languages": ["Perl", "Prolog", "SQL", "Kotlin"],
+      "frameworks": ["Vue", "OpenCV", "FastAPI"],
+      "workWith": ["Jamal Robinson", "James Hall", "Charlotte Baker"],
+      "dontWorkWith": ["Alice Johnson", "Charlotte Baker"]
+   },
+   {
+      "id": 30,
+      "name": "Aria Campbell",
+      "major": "Network Engineering",
+      "languages": ["Julia", "R", "Go", "Bash"],
+      "frameworks": ["Tailwind CSS", "Next.js", "OpenCV"],
+      "workWith": ["Alice Johnson", "Henry Wright", "Lucas Adams"],
+      "dontWorkWith": ["Mia Lewis", "Hannah Patel"]
+   },
+   {
+      "id": 31,
+      "name": "Matthew Green",
+      "major": "Data Science",
+      "languages": ["JavaScript", "Java", "Go", "Julia"],
+      "frameworks": ["Keras", "Express", "PyTorch"],
+      "workWith": ["Wyatt Russell", "Liam Anderson", "Mia Lewis"],
+      "dontWorkWith": ["Noah White", "Avery Howard"]
+   },
+   {
+      "id": 32,
+      "name": "Scarlett Evans",
+      "major": "Artificial Intelligence",
+      "languages": ["R", "Julia", "Perl", "Rust"],
+      "frameworks": ["PyTorch", "Metasploit", "Figma"],
+      "workWith": ["Alice Johnson", "Avery Howard", "Amelia Scott"],
+      "dontWorkWith": ["Harper Turner", "Aria Campbell"]
+   },
+   {
+      "id": 33,
+      "name": "Jackson Murphy",
+      "major": "Robotics",
+      "languages": ["Kotlin", "Python", "R", "JavaScript"],
+      "frameworks": ["Next.js", "Laravel", "Rails"],
+      "workWith": ["Hannah Patel", "Mia Lewis", "James Hall"],
+      "dontWorkWith": ["Zoe Hughes", "Frank Miller"]
+   },
+   {
+      "id": 34,
+      "name": "Victoria Reed",
+      "major": "Software Engineering",
+      "languages": ["C#", "Python", "Kotlin", "F#"],
+      "frameworks": ["Pandas", "Bootstrap", "TensorFlow"],
+      "workWith": ["Layla Foster", "William Wood", "Michael Peterson"],
+      "dontWorkWith": ["Wyatt Russell", "Benjamin Young"]
+   },
+   {
+      "id": 35,
+      "name": "Sebastian Ward",
+      "major": "Cybersecurity",
+      "languages": ["Prolog", "MATLAB", "Java", "Kotlin"],
+      "frameworks": ["PyTorch", "Qt", "Wireshark"],
+      "workWith": ["Mia Lewis", "Isabella Garcia", "Michael Peterson"],
+      "dontWorkWith": ["Logan Bennett", "Wyatt Russell"]
+   },
+   {
+      "id": 36,
+      "name": "Zoe Hughes",
+      "major": "Computer Engineering",
+      "languages": ["R", "Bash", "PHP", "Julia"],
+      "frameworks": ["Wireshark", "Tailwind CSS", "PyTorch"],
+      "workWith": ["Hannah Patel", "Sophia Martinez", "Elijah Price"],
+      "dontWorkWith": ["Henry Wright", "Chloe Rogers"]
+   },
+   {
+      "id": 37,
+      "name": "Elijah Price",
+      "major": "Computer Engineering",
+      "languages": ["Assembly", "Python", "Bash", "R"],
+      "frameworks": ["Tailwind CSS", "Django", "Node.js"],
+      "workWith": ["James Hall", "Lucas Adams", "Henry Wright"],
+      "dontWorkWith": ["Grace Brooks", "Frank Miller"]
+   },
+   {
+      "id": 38,
+      "name": "Chloe Rogers",
+      "major": "Data Analytics",
+      "languages": ["SQL", "Kotlin", "Perl", "Assembly"],
+      "frameworks": ["React", "Angular", "Rails"],
+      "workWith": ["Sophia Martinez", "William Wood", "Frank Miller"],
+      "dontWorkWith": ["Grace Brooks", "Mia Lewis"]
+   },
+   {
+      "id": 39,
+      "name": "William Wood",
+      "major": "Software Engineering",
+      "languages": ["Go", "Julia", "Perl", "Scala"],
+      "frameworks": ["Vue", "Pandas", "Angular"],
+      "workWith": ["Owen Perry", "Alexander King", "Olivia Brown"],
+      "dontWorkWith": ["Sebastian Ward", "Daniel Lopez"]
+   },
+   {
+      "id": 40,
+      "name": "Layla Foster",
+      "major": "Data Analytics",
+      "languages": ["MATLAB", "TypeScript", "C++", "C#"],
+      "frameworks": ["Angular", "Wireshark", "Spring Boot"],
+      "workWith": ["Lucas Adams", "Owen Perry", "Charlie Nguyen"],
+      "dontWorkWith": ["Grace Brooks", "Olivia Brown"]
+   },
+   {
+      "id": 41,
+      "name": "Michael Peterson",
+      "major": "Information Systems",
+      "languages": ["Bash", "F#", "Kotlin", "Dart"],
+      "frameworks": ["Django", "Qt", "Vue"],
+      "workWith": ["Liam Anderson", "Wyatt Russell", "Harper Turner"],
+      "dontWorkWith": ["Grace Brooks", "Aria Campbell"]
+   },
+   {
+      "id": 42,
+      "name": "Riley Morgan",
+      "major": "Data Science",
+      "languages": ["Rust", "Bash", "Lisp", "Kotlin"],
+      "frameworks": ["React", "Node.js", "Angular"],
+      "workWith": ["Ella Rivera", "Aria Campbell", "Henry Wright"],
+      "dontWorkWith": ["Lucas Adams", "Mason Taylor"]
+   },
+   {
+      "id": 43,
+      "name": "Logan Bennett",
+      "major": "Information Systems",
+      "languages": ["Lisp", "Java", "Assembly", "Julia"],
+      "frameworks": ["Angular", "Rails", "Django"],
+      "workWith": ["Sebastian Ward", "Layla Foster", "Lily Richardson"],
+      "dontWorkWith": ["Jamal Robinson", "Avery Howard"]
+   },
+   {
+      "id": 44,
+      "name": "Avery Howard",
+      "major": "Information Technology",
+      "languages": ["C#", "Prolog", "Bash", "R"],
+      "frameworks": ["Wireshark", "React", "Laravel"],
+      "workWith": ["Lily Richardson", "Ava Wilson", "Carter Cox"],
+      "dontWorkWith": ["Jamal Robinson", "Hannah Patel"]
+   },
+   {
+      "id": 45,
+      "name": "Carter Cox",
+      "major": "Network Engineering",
+      "languages": ["Ruby", "SQL", "Dart", "Perl"],
+      "frameworks": ["Angular", "FastAPI", "Django"],
+      "workWith": ["Jackson Murphy", "Ivy Chen", "Aria Campbell"],
+      "dontWorkWith": ["Grace Brooks", "David Kim"]
+   },
+   {
+      "id": 46,
+      "name": "Lily Richardson",
+      "major": "Computer Engineering",
+      "languages": ["PHP", "Rust", "Julia", "Prolog"],
+      "frameworks": ["PyTorch", "Figma", "OpenCV"],
+      "workWith": ["Sebastian Ward", "Jackson Murphy", "Owen Perry"],
+      "dontWorkWith": ["Zoe Hughes", "Nora Coleman"]
+   },
+   {
+      "id": 47,
+      "name": "Owen Perry",
+      "major": "Computer Science",
+      "languages": ["Ruby", "Julia", "MATLAB", "Java"],
+      "frameworks": ["Rails", "Figma", "Hibernate"],
+      "workWith": ["Matthew Green", "Jackson Murphy", "Frank Miller"],
+      "dontWorkWith": ["Amelia Scott", "Mason Taylor"]
+   },
+   {
+      "id": 48,
+      "name": "Grace Brooks",
+      "major": "Information Systems",
+      "languages": ["Perl", "Java", "Ruby", "C#"],
+      "frameworks": ["Hibernate", "ASP.NET", "Django"],
+      "workWith": ["James Hall", "Michael Peterson", "Jackson Murphy"],
+      "dontWorkWith": ["Daniel Lopez", "Isabella Garcia"]
+   },
+   {
+      "id": 49,
+      "name": "Wyatt Russell",
+      "major": "Data Analytics",
+      "languages": ["JavaScript", "Kotlin", "Go", "C++"],
+      "frameworks": ["Keras", "ASP.NET", "Wireshark"],
+      "workWith": ["Daniel Lopez", "Matthew Green", "Owen Perry"],
+      "dontWorkWith": ["Harper Turner", "Logan Bennett"]
+   },
+   {
+      "id": 50,
+      "name": "Nora Coleman",
+      "major": "Robotics",
+      "languages": ["Bash", "R", "Java", "TypeScript"],
+      "frameworks": ["Metasploit", "TensorFlow", "Tailwind CSS"],
+      "workWith": ["Owen Perry", "Lucas Adams", "Frank Miller"],
+      "dontWorkWith": ["Scarlett Evans", "Logan Bennett"]
+   }
+]
